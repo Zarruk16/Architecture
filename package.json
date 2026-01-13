@@ -1,0 +1,21 @@
+{
+  "name": "threejs-3d-room-designer",
+  "version": "1.0.0",
+  "description": "Three.js-based room configurator (floor planner + product configurator)",
+  "scripts": {
+    "start": "serve -s . -l 3000",
+    "dev": "serve -s . -l 3000"
+  },
+  "keywords": [
+    "threejs",
+    "3d",
+    "room-designer",
+    "configurator"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
+
